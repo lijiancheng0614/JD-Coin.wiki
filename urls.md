@@ -4,7 +4,7 @@
 
     京东会员 https://vip.m.jd.com/
 
-    京豆乐园 https://wqs.jd.com/promote/201801/bean/index.html
+    <del>京豆乐园 https://wqs.jd.com/promote/201801/bean/index.html</del>
 
     每日福利 https://wqs.jd.com/promote/201712/mwelfare/m.html
 
