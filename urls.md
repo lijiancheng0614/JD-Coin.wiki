@@ -30,7 +30,7 @@
 
     东东农场 https://h5.m.jd.com/babelDiy/Zeus/2rooSNdvm3kS9y21MYCnek4SaoWj/index.html
 
-    宠汪汪 https://jdjoy.jd.com/dist/jddog/index.html#/pages/jdDog/jdDog
+    宠汪汪 https://jdjoy.jd.com/dist/jddog/index.html
 
     京喜金币 https://wqsh.jd.com/pingou/taskcenter/index.html
 
