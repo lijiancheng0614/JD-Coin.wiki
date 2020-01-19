@@ -1,30 +1,32 @@
+京东会员 https://vip.m.jd.com/
+
 1. 京豆
 
     领京豆 https://bean.m.jd.com/rank/index.action
-
-    京东会员 https://vip.m.jd.com/
-
-    <del>京豆乐园 https://wqs.jd.com/promote/201801/bean/index.html</del>
-
-    每日福利 https://wqs.jd.com/promote/201712/mwelfare/m.html
-
-    京豆寻宝 https://m.jr.jd.com/mjractivity/rn/payGames/index.html?RN=payGames
 
     种豆得豆 https://bean.m.jd.com/plantBean/index
 
     简单赚钱 https://jddx.jd.com/m/jdd/money/index.html?from=jxqy
 
+    <del>京豆乐园 https://wqs.jd.com/promote/201801/bean/index.html</del>
+
+    <del>每日福利 https://wqs.jd.com/promote/201712/mwelfare/m.html</del>
+
+    <del>京豆寻宝 https://m.jr.jd.com/mjractivity/rn/payGames/index.html?RN=payGames</del>
+
 2. 钢镚
 
-    打卡领钢镚 https://m.jr.jd.com/spe/qyy/hzq/index.html?usertype=1176&from=daka#/
+    签到领钢镚 https://uf.jr.jd.com/activities/sign/v5/index.html
 
-    钢镚撒币红包 https://red-e.jd.com/resources/red_envelope_ground/Home.html
+    <del>签到领钢镚 https://m.jr.jd.com/vip/sign/html/index.html</del>
 
-    签到领钢镚 https://m.jr.jd.com/vip/sign/html/index.html
+    <del>打卡领钢镚 https://m.jr.jd.com/spe/qyy/hzq/index.html?usertype=1176&from=daka#/</del>
 
-    分享得钢镚 https://m.jr.jd.com/integrate/inviteFriendsTwo/html/jd.html
+    <del>钢镚撒币红包 https://red-e.jd.com/resources/red_envelope_ground/Home.html</del>
 
-    登录送钢镚 https://m.jr.jd.com/activity/brief/get5Coin/index.html
+    <del>分享得钢镚 https://m.jr.jd.com/integrate/inviteFriendsTwo/html/jd.html</del>
+
+    <del>登录送钢镚 https://m.jr.jd.com/activity/brief/get5Coin/index.html</del>
 
 3. 其它
 
