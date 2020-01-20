@@ -4,9 +4,13 @@
 
     领京豆 https://bean.m.jd.com/rank/index.action
 
+    领京豆-摇一摇 https://vip.m.jd.com/newPage/reward/reward
+
     种豆得豆 https://bean.m.jd.com/plantBean/index
 
     简单赚钱 https://jddx.jd.com/m/jdd/money/index.html?from=jxqy
+
+    福利转盘 https://turntable.m.jd.com/?actId=jgpqtzjhvaoym
 
     <del>京豆乐园 https://wqs.jd.com/promote/201801/bean/index.html</del>
 
