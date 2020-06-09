@@ -32,9 +32,17 @@
 
     <del>登录送钢镚 https://m.jr.jd.com/activity/brief/get5Coin/index.html</del>
 
-3. 其它
+3. 金贴
+
+    领金贴 https://active.jd.com/forever/cashback/index
+
+    边玩边赚 https://uua.jr.jd.com/mem-channel/polymerization/
+
+4. 其它
 
     东东农场 https://h5.m.jd.com/babelDiy/Zeus/2rooSNdvm3kS9y21MYCnek4SaoWj/index.html
+
+    养猪猪 https://u.jr.jd.com/uc-fe-wxgrowing/cloudpig/index/
 
     宠汪汪 https://jdjoy.jd.com/dist/jddog/index.html
 
